@@ -1,0 +1,8 @@
+# Meshtastic kaynak kodu (upstream klonu) - README'deki adimlarla indirilir
+firmware/kaynak/
+# Derleme araci ve kayitlari
+firmware/.venv/
+firmware/derleme.log
+__pycache__/
+# Office gecici dosyalari
+~$*

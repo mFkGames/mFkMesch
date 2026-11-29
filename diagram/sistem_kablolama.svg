@@ -1,0 +1,289 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2100 1400" width="100%" height="100%" style="background:#0f172a; font-family: Segoe UI, sans-serif;">
+<rect x="0" y="0" width="2100" height="85" fill="#1e293b"/>
+<line x1="0" y1="85" x2="2100" y2="85" stroke="#f97316" stroke-width="3"/>
+<text x="40" y="42" fill="#ffffff" font-size="26" font-weight="bold">MFK-DIY · TÜM SİSTEM KABLOLAMA PLANI (Ra-01SCH ARKA YÜZÜNE GÖRE)</text>
+<text x="40" y="70" fill="#94a3b8" font-size="14">OLED, LiPo pil, aç/kapa anahtarı, ProMicro ve Ra-01SCH (arka yüz). Modülün arka baskısında “Ra-01S A518” yazar; bu normaldir, kart Ra-01SCH ile ortaktır.</text>
+<rect x="845" y="177" width="260" height="760" rx="16" fill="#05080f"/>
+<rect x="840" y="170" width="260" height="760" rx="16" fill="#111827" stroke="#3b82f6" stroke-width="2"/>
+<rect x="932" y="152" width="76" height="32" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<rect x="942" y="158" width="56" height="20" rx="4" fill="#0f172a"/>
+<text x="970" y="173" fill="#e2e8f0" font-size="13" font-weight="bold" text-anchor="middle">USB-C</text>
+<text x="970" y="222" fill="#ffffff" font-size="17" font-weight="bold" text-anchor="middle">nRF52840 ProMicro</text>
+<text x="970" y="245" fill="#94a3b8" font-size="12" text-anchor="middle">Ana İşlemci / BLE</text>
+<rect x="905" y="460" width="130" height="140" rx="6" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+<text x="970" y="530" fill="#f8fafc" font-size="17" font-weight="bold" text-anchor="middle">nRF52840</text>
+<text x="970" y="555" fill="#94a3b8" font-size="12" text-anchor="middle">QIAA-R</text>
+<circle cx="858" cy="265.0" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="858" cy="265.0" r="4" fill="#000000"/>
+<text x="873" y="270.0" fill="#f8fafc" font-size="13" font-weight="bold">B-</text>
+<circle cx="858" cy="318.3333333333333" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="858" cy="318.3333333333333" r="4" fill="#475569"/>
+<text x="873" y="323.3333333333333" fill="#f8fafc" font-size="13" font-weight="bold">006</text>
+<circle cx="858" cy="371.6666666666667" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="858" cy="371.6666666666667" r="4" fill="#475569"/>
+<text x="873" y="376.6666666666667" fill="#f8fafc" font-size="13" font-weight="bold">008</text>
+<circle cx="858" cy="425.0" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="858" cy="425.0" r="4" fill="#94a3b8"/>
+<text x="873" y="430.0" fill="#f8fafc" font-size="13" font-weight="bold">GND</text>
+<circle cx="858" cy="478.33333333333337" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="858" cy="478.33333333333337" r="4" fill="#475569"/>
+<text x="873" y="483.33333333333337" fill="#f8fafc" font-size="13" font-weight="bold">GND</text>
+<circle cx="858" cy="531.6666666666667" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="858" cy="531.6666666666667" r="4" fill="#f8fafc"/>
+<text x="873" y="536.6666666666667" fill="#f8fafc" font-size="13" font-weight="bold">017</text>
+<circle cx="858" cy="585.0" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="858" cy="585.0" r="4" fill="#475569"/>
+<text x="873" y="590.0" fill="#f8fafc" font-size="13" font-weight="bold">020</text>
+<circle cx="858" cy="638.3333333333334" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="858" cy="638.3333333333334" r="4" fill="#475569"/>
+<text x="873" y="643.3333333333334" fill="#f8fafc" font-size="13" font-weight="bold">022</text>
+<circle cx="858" cy="691.6666666666667" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="858" cy="691.6666666666667" r="4" fill="#475569"/>
+<text x="873" y="696.6666666666667" fill="#f8fafc" font-size="13" font-weight="bold">024</text>
+<circle cx="858" cy="745.0" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="858" cy="745.0" r="4" fill="#475569"/>
+<text x="873" y="750.0" fill="#f8fafc" font-size="13" font-weight="bold">100</text>
+<circle cx="858" cy="798.3333333333334" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="858" cy="798.3333333333334" r="4" fill="#10b981"/>
+<text x="873" y="803.3333333333334" fill="#f8fafc" font-size="13" font-weight="bold">011</text>
+<circle cx="858" cy="851.6666666666667" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="858" cy="851.6666666666667" r="4" fill="#84cc16"/>
+<text x="873" y="856.6666666666667" fill="#f8fafc" font-size="13" font-weight="bold">104</text>
+<circle cx="858" cy="905.0" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="858" cy="905.0" r="4" fill="#475569"/>
+<text x="873" y="910.0" fill="#f8fafc" font-size="13" font-weight="bold">106</text>
+<circle cx="1082" cy="265.0" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1082" cy="265.0" r="4" fill="#ef4444"/>
+<text x="1067" y="270.0" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="end">B+</text>
+<circle cx="1082" cy="318.3333333333333" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1082" cy="318.3333333333333" r="4" fill="#475569"/>
+<text x="1067" y="323.3333333333333" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="end">RAW</text>
+<circle cx="1082" cy="371.6666666666667" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1082" cy="371.6666666666667" r="4" fill="#64748b"/>
+<text x="1067" y="376.6666666666667" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="end">GND</text>
+<circle cx="1082" cy="425.0" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1082" cy="425.0" r="4" fill="#475569"/>
+<text x="1067" y="430.0" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="end">RST</text>
+<circle cx="1082" cy="478.33333333333337" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1082" cy="478.33333333333337" r="4" fill="#f97316"/>
+<text x="1067" y="483.33333333333337" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="end">VCC</text>
+<circle cx="1082" cy="531.6666666666667" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1082" cy="531.6666666666667" r="4" fill="#475569"/>
+<text x="1067" y="536.6666666666667" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="end">031</text>
+<circle cx="1082" cy="585.0" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1082" cy="585.0" r="4" fill="#d946ef"/>
+<text x="1067" y="590.0" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="end">029</text>
+<circle cx="1082" cy="638.3333333333334" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1082" cy="638.3333333333334" r="4" fill="#eab308"/>
+<text x="1067" y="643.3333333333334" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="end">002</text>
+<circle cx="1082" cy="691.6666666666667" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1082" cy="691.6666666666667" r="4" fill="#06b6d4"/>
+<text x="1067" y="696.6666666666667" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="end">115</text>
+<circle cx="1082" cy="745.0" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1082" cy="745.0" r="4" fill="#2563eb"/>
+<text x="1067" y="750.0" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="end">113</text>
+<circle cx="1082" cy="798.3333333333334" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1082" cy="798.3333333333334" r="4" fill="#6366f1"/>
+<text x="1067" y="803.3333333333334" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="end">111</text>
+<circle cx="1082" cy="851.6666666666667" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1082" cy="851.6666666666667" r="4" fill="#8b5cf6"/>
+<text x="1067" y="856.6666666666667" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="end">010</text>
+<circle cx="1082" cy="905.0" r="8" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1082" cy="905.0" r="4" fill="#f59e0b"/>
+<text x="1067" y="910.0" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="end">009</text>
+<rect x="95" y="177" width="340" height="370" rx="14" fill="#05080f"/>
+<rect x="90" y="170" width="340" height="370" rx="14" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/>
+<text x="115" y="206" fill="#ffffff" font-size="17" font-weight="bold">0.96" I2C OLED Ekran</text>
+<text x="115" y="228" fill="#94a3b8" font-size="12">SSD1306 Modülü · 128x64</text>
+<rect x="110" y="245" width="300" height="200" rx="6" fill="#0a0f1e" stroke="#334155" stroke-width="2"/>
+<text x="135" y="295" fill="#38bdf8" font-size="17" font-weight="bold">MESHTASTIC</text>
+<text x="135" y="325" fill="#ffffff" font-size="17" font-weight="bold">mFk DIY Node</text>
+<text x="135" y="360" fill="#4ade80" font-size="11">Bat: 4.18V (99%)</text>
+<text x="135" y="390" fill="#facc15" font-size="11">EU_868 · 869.525 MHz</text>
+<circle cx="135.0" cy="475" r="7" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="135.0" cy="475" r="4" fill="#475569"/>
+<text x="135.0" y="461" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="middle">GND</text>
+<circle cx="218.33333333333331" cy="475" r="7" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="218.33333333333331" cy="475" r="4" fill="#f43f5e"/>
+<text x="218.33333333333331" y="461" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="middle">VCC</text>
+<circle cx="301.66666666666663" cy="475" r="7" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="301.66666666666663" cy="475" r="4" fill="#10b981"/>
+<text x="301.66666666666663" y="461" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="middle">SCL</text>
+<circle cx="385.0" cy="475" r="7" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="385.0" cy="475" r="4" fill="#84cc16"/>
+<text x="385.0" y="461" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="middle">SDA</text>
+<rect x="95" y="667" width="340" height="200" rx="14" fill="#05080f"/>
+<rect x="90" y="660" width="340" height="200" rx="14" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+<rect x="395" y="660" width="35" height="200" rx="4" fill="#d97706"/>
+<text x="115" y="725" fill="#0f172a" font-size="26" font-weight="bold">3.7V LiPo Batarya</text>
+<text x="115" y="765" fill="#334155" font-size="17" font-weight="bold">500–1000 mAh</text>
+<text x="115" y="795" fill="#64748b" font-size="14">Dahili Koruma Kartlı (BMS)</text>
+<circle cx="422" cy="725" r="7" fill="#0f172a"/>
+<text x="397" y="733" fill="#ffffff" font-size="24" font-weight="bold">−</text>
+<circle cx="422" cy="795" r="7" fill="#b91c1c"/>
+<text x="397" y="803" fill="#ffffff" font-size="24" font-weight="bold">+</text>
+<rect x="1485" y="177" width="520" height="760" rx="16" fill="#05080f"/>
+<rect x="1480" y="170" width="520" height="760" rx="16" fill="#14181e" stroke="#3b82f6" stroke-width="2"/>
+<text x="1510" y="210" fill="#3b82f6" font-size="17" font-weight="bold">RA-01SCH · ARKA YÜZ (yazılı taraf)</text>
+<text x="1510" y="232" fill="#94a3b8" font-size="11">Pin adları kartın arkasındaki beyaz yazılarla aynı sırada</text>
+<text x="1740" y="610" fill="#ffffff" font-size="22" font-weight="bold" text-anchor="middle">Ra-01SCH</text>
+<text x="1740" y="640" fill="#94a3b8" font-size="13" text-anchor="middle">(arka baskı: Ra-01S A518)</text>
+<circle cx="1975" cy="275" r="10" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1975" cy="275" r="4" fill="#fef08a"/>
+<rect x="1484" y="262.0" width="24" height="26" rx="5" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1496" cy="275.0" r="5" fill="#64748b"/>
+<text x="1518" y="280.0" fill="#ffffff" font-size="13" font-weight="bold">GND</text>
+<rect x="1484" y="349.1428571428571" width="24" height="26" rx="5" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1496" cy="362.1428571428571" r="5" fill="#2563eb"/>
+<text x="1518" y="367.1428571428571" fill="#ffffff" font-size="13" font-weight="bold">NSS</text>
+<rect x="1484" y="436.2857142857143" width="24" height="26" rx="5" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1496" cy="449.2857142857143" r="5" fill="#06b6d4"/>
+<text x="1518" y="454.2857142857143" fill="#ffffff" font-size="13" font-weight="bold">MOSI</text>
+<rect x="1484" y="523.4285714285714" width="24" height="26" rx="5" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1496" cy="536.4285714285714" r="5" fill="#eab308"/>
+<text x="1518" y="541.4285714285714" fill="#ffffff" font-size="13" font-weight="bold">MISO</text>
+<rect x="1484" y="610.5714285714286" width="24" height="26" rx="5" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1496" cy="623.5714285714286" r="5" fill="#6366f1"/>
+<text x="1518" y="628.5714285714286" fill="#ffffff" font-size="13" font-weight="bold">SCK</text>
+<rect x="1484" y="697.7142857142857" width="24" height="26" rx="5" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1496" cy="710.7142857142857" r="5" fill="#f8fafc"/>
+<text x="1518" y="715.7142857142857" fill="#ffffff" font-size="13" font-weight="bold">RXEN</text>
+<rect x="1484" y="784.8571428571429" width="24" height="26" rx="5" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1496" cy="797.8571428571429" r="5" fill="#d946ef"/>
+<text x="1518" y="802.8571428571429" fill="#ffffff" font-size="13" font-weight="bold">BUSY</text>
+<rect x="1484" y="872.0" width="24" height="26" rx="5" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1496" cy="885.0" r="5" fill="#64748b"/>
+<text x="1518" y="890.0" fill="#ffffff" font-size="13" font-weight="bold">GND</text>
+<rect x="1972" y="262.0" width="24" height="26" rx="5" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1984" cy="275.0" r="5" fill="#475569"/>
+<text x="1962" y="280.0" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="end">ANT</text>
+<rect x="1972" y="349.1428571428571" width="24" height="26" rx="5" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1984" cy="362.1428571428571" r="5" fill="#94a3b8"/>
+<text x="1962" y="367.1428571428571" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="end">GND</text>
+<rect x="1972" y="436.2857142857143" width="24" height="26" rx="5" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1984" cy="449.2857142857143" r="5" fill="#f97316"/>
+<text x="1962" y="454.2857142857143" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="end">3V3</text>
+<rect x="1972" y="523.4285714285714" width="24" height="26" rx="5" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1984" cy="536.4285714285714" r="5" fill="#f59e0b"/>
+<text x="1962" y="541.4285714285714" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="end">RST</text>
+<rect x="1972" y="610.5714285714286" width="24" height="26" rx="5" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1984" cy="623.5714285714286" r="5" fill="#ef4444"/>
+<text x="1962" y="628.5714285714286" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="end">TXEN</text>
+<rect x="1972" y="697.7142857142857" width="24" height="26" rx="5" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1984" cy="710.7142857142857" r="5" fill="#8b5cf6"/>
+<text x="1962" y="715.7142857142857" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="end">DIO1</text>
+<rect x="1972" y="784.8571428571429" width="24" height="26" rx="5" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1984" cy="797.8571428571429" r="5" fill="#ef4444"/>
+<text x="1962" y="802.8571428571429" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="end">DIO2</text>
+<rect x="1972" y="872.0" width="24" height="26" rx="5" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1984" cy="885.0" r="5" fill="#475569"/>
+<text x="1962" y="890.0" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="end">DIO3</text>
+<path d="M 1984 623.5714285714286 C 1864 643.5714285714286, 1864 777.8571428571429, 1984 797.8571428571429" fill="none" stroke="#ef4444" stroke-width="5"/>
+<text x="1874" y="682.7142857142858" fill="#ef4444" font-size="12" font-weight="bold" text-anchor="end">TXEN↔DIO2</text>
+<text x="1874" y="697.7142857142858" fill="#ef4444" font-size="11" text-anchor="end">köprü teli</text>
+<rect x="1690" y="364.71428571428567" width="276" height="128" rx="10" fill="#facc15" fill-opacity="0.08" stroke="#facc15" stroke-width="2" stroke-dasharray="8 5"/>
+<path d="M 1908 394.71428571428567 L 1984 394.71428571428567 L 1984 375.1428571428571" fill="none" stroke="#e2e8f0" stroke-width="3"/>
+<path d="M 1908 416.71428571428567 L 1984 416.71428571428567 L 1984 436.2857142857143" fill="none" stroke="#ef4444" stroke-width="3"/>
+<rect x="1818" y="382.71428571428567" width="90" height="46" rx="10" fill="#2563eb" stroke="#bfdbfe" stroke-width="2"/>
+<rect x="1822" y="385.71428571428567" width="82" height="13" rx="5" fill="#e2e8f0"/>
+<text x="1863.0" y="396.71428571428567" fill="#1e3a8a" font-size="13" font-weight="bold" text-anchor="middle">− − − −</text>
+<text x="1863.0" y="418.71428571428567" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">220µF</text>
+<text x="1808" y="402.71428571428567" fill="#facc15" font-size="15" font-weight="bold" text-anchor="end">KONDANSATÖR</text>
+<text x="1808" y="420.71428571428567" fill="#facc15" font-size="12" text-anchor="end">220 µF · modül üstüne</text>
+<text x="1960" y="474.71428571428567" fill="#e2e8f0" font-size="11" text-anchor="end">şerit (−) → GND · uzun bacak (+) → 3V3</text>
+<rect x="845" y="967" width="260" height="110" rx="14" fill="#05080f"/>
+<rect x="840" y="960" width="260" height="110" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+<text x="858" y="990" fill="#f8fafc" font-size="13" font-weight="bold">AÇ / KAPA SÜRGÜLÜ ANAHTAR</text>
+<text x="858" y="1008" fill="#94a3b8" font-size="11">Pil Güç Kontrolü</text>
+<rect x="865" y="1020" width="90" height="36" rx="5" fill="#0f172a" stroke="#475569" stroke-width="2"/>
+<rect x="910" y="1018" width="40" height="36" rx="4" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+<text x="930" y="1041" fill="#0f172a" font-size="13" font-weight="bold" text-anchor="middle">ON</text>
+<circle cx="990" cy="1032" r="7" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="990" cy="1032" r="4" fill="#b91c1c"/>
+<text x="990" y="1054" fill="#b91c1c" font-size="11" text-anchor="middle">Pil (+)</text>
+<circle cx="1055" cy="1032" r="7" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+<circle cx="1055" cy="1032" r="4" fill="#ef4444"/>
+<text x="1055" y="1054" fill="#ef4444" font-size="11" text-anchor="middle">B+</text>
+<path d="M 422 725 L 482 725 L 482 265.0 L 858 265.0" fill="none" stroke="#cbd5e1" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 422 725 L 482 725 L 482 265.0 L 858 265.0" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 422 795 L 462 795 L 462 1020 L 990 1020 L 990 1032" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 422 795 L 462 795 L 462 1020 L 990 1020 L 990 1032" fill="none" stroke="#b91c1c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1055 1032 L 1055 945 L 1135 945 L 1135 265.0 L 1082 265.0" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1055 1032 L 1055 945 L 1135 945 L 1135 265.0 L 1082 265.0" fill="none" stroke="#ef4444" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 135.0 475 L 135.0 505 L 778 505 L 778 478.33333333333337 L 858 478.33333333333337" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 135.0 475 L 135.0 505 L 778 505 L 778 478.33333333333337 L 858 478.33333333333337" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 218.33333333333331 475 L 218.33333333333331 520 L 798 520 L 798 110 L 1150 110 L 1150 478.33333333333337 L 1082 478.33333333333337" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 218.33333333333331 475 L 218.33333333333331 520 L 798 520 L 798 110 L 1150 110 L 1150 478.33333333333337 L 1082 478.33333333333337" fill="none" stroke="#f43f5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 301.66666666666663 475 L 301.66666666666663 535 L 818 535 L 818 798.3333333333334 L 858 798.3333333333334" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 301.66666666666663 475 L 301.66666666666663 535 L 818 535 L 818 798.3333333333334 L 858 798.3333333333334" fill="none" stroke="#10b981" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 385.0 475 L 385.0 550 L 838 550 L 838 851.6666666666667 L 858 851.6666666666667" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 385.0 475 L 385.0 550 L 838 550 L 838 851.6666666666667 L 858 851.6666666666667" fill="none" stroke="#84cc16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1496 797.8571428571429 L 1320 797.8571428571429 L 1320 585.0 L 1082 585.0" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1496 797.8571428571429 L 1320 797.8571428571429 L 1320 585.0 L 1082 585.0" fill="none" stroke="#d946ef" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1496 536.4285714285714 L 1300 536.4285714285714 L 1300 638.3333333333334 L 1082 638.3333333333334" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1496 536.4285714285714 L 1300 536.4285714285714 L 1300 638.3333333333334 L 1082 638.3333333333334" fill="none" stroke="#eab308" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1496 449.2857142857143 L 1280 449.2857142857143 L 1280 691.6666666666667 L 1082 691.6666666666667" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1496 449.2857142857143 L 1280 449.2857142857143 L 1280 691.6666666666667 L 1082 691.6666666666667" fill="none" stroke="#06b6d4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1496 362.1428571428571 L 1260 362.1428571428571 L 1260 745.0 L 1082 745.0" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1496 362.1428571428571 L 1260 362.1428571428571 L 1260 745.0 L 1082 745.0" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1496 623.5714285714286 L 1240 623.5714285714286 L 1240 798.3333333333334 L 1082 798.3333333333334" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1496 623.5714285714286 L 1240 623.5714285714286 L 1240 798.3333333333334 L 1082 798.3333333333334" fill="none" stroke="#6366f1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1496 710.7142857142857 L 1340 710.7142857142857 L 1340 130 L 808 130 L 808 531.6666666666667 L 858 531.6666666666667" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1496 710.7142857142857 L 1340 710.7142857142857 L 1340 130 L 808 130 L 808 531.6666666666667 L 858 531.6666666666667" fill="none" stroke="#f8fafc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1984 362.1428571428571 L 2035 362.1428571428571 L 2035 95 L 788 95 L 788 425.0 L 858 425.0" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1984 362.1428571428571 L 2035 362.1428571428571 L 2035 95 L 788 95 L 788 425.0 L 858 425.0" fill="none" stroke="#94a3b8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1984 449.2857142857143 L 2020 449.2857142857143 L 2020 150 L 1165 150 L 1165 478.33333333333337 L 1082 478.33333333333337" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1984 449.2857142857143 L 2020 449.2857142857143 L 2020 150 L 1165 150 L 1165 478.33333333333337 L 1082 478.33333333333337" fill="none" stroke="#f97316" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1984 536.4285714285714 L 2020 536.4285714285714 L 2020 960 L 1125 960 L 1125 905.0 L 1082 905.0" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1984 536.4285714285714 L 2020 536.4285714285714 L 2020 960 L 1125 960 L 1125 905.0 L 1082 905.0" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1984 710.7142857142857 L 2035 710.7142857142857 L 2035 975 L 1140 975 L 1140 851.6666666666667 L 1082 851.6666666666667" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1984 710.7142857142857 L 2035 710.7142857142857 L 2035 975 L 1140 975 L 1140 851.6666666666667 L 1082 851.6666666666667" fill="none" stroke="#8b5cf6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1496 885.0 L 1462 885.0 L 1462 300 L 1112 300 L 1112 371.6666666666667 L 1082 371.6666666666667" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1496 885.0 L 1462 885.0 L 1462 300 L 1112 300 L 1112 371.6666666666667 L 1082 371.6666666666667" fill="none" stroke="#64748b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1496 275.0 L 1462 275.0 L 1462 300" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1496 275.0 L 1462 275.0 L 1462 300" fill="none" stroke="#64748b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1462" cy="300" r="6" fill="#64748b"/>
+<rect x="40" y="1100" width="2020" height="270" rx="12" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+<text x="60" y="1132" fill="#ffffff" font-size="15" font-weight="bold">RENK REHBERİ VE KONTROL LİSTESİ</text>
+<circle cx="70" cy="1165" r="7" fill="#000000" stroke="#ffffff" stroke-width="1"/>
+<text x="86" y="1170" fill="#cbd5e1" font-size="13">Siyah: Pil (−) → B-</text>
+<circle cx="570" cy="1165" r="7" fill="#b91c1c" stroke="#ffffff" stroke-width="1"/>
+<text x="586" y="1170" fill="#cbd5e1" font-size="13">Bordo: Pil (+) → Anahtar</text>
+<circle cx="1070" cy="1165" r="7" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<text x="1086" y="1170" fill="#cbd5e1" font-size="13">Kırmızı: Anahtar → B+</text>
+<circle cx="1570" cy="1165" r="7" fill="#f97316" stroke="#ffffff" stroke-width="1"/>
+<text x="1586" y="1170" fill="#cbd5e1" font-size="13">Turuncu: Ra 3V3 → VCC</text>
+<circle cx="70" cy="1195" r="7" fill="#f43f5e" stroke="#ffffff" stroke-width="1"/>
+<text x="86" y="1200" fill="#cbd5e1" font-size="13">Pembe: OLED VCC → VCC</text>
+<circle cx="570" cy="1195" r="7" fill="#94a3b8" stroke="#ffffff" stroke-width="1"/>
+<text x="586" y="1200" fill="#cbd5e1" font-size="13">Gri: Ra GND (sağ, pin 2) → Sol 4</text>
+<circle cx="1070" cy="1195" r="7" fill="#64748b" stroke="#ffffff" stroke-width="1"/>
+<text x="1086" y="1200" fill="#cbd5e1" font-size="13">Koyu gri: Ra sol 2 GND (pin 9+16) → Sağ 3</text>
+<circle cx="1570" cy="1195" r="7" fill="#475569" stroke="#ffffff" stroke-width="1"/>
+<text x="1586" y="1200" fill="#cbd5e1" font-size="13">Arduvaz: OLED GND → Sol 5</text>
+<circle cx="70" cy="1225" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="86" y="1230" fill="#cbd5e1" font-size="13">Mavi: NSS → Sağ 10 (113)</text>
+<circle cx="570" cy="1225" r="7" fill="#06b6d4" stroke="#ffffff" stroke-width="1"/>
+<text x="586" y="1230" fill="#cbd5e1" font-size="13">Turkuaz: MOSI → Sağ 9 (115)</text>
+<circle cx="1070" cy="1225" r="7" fill="#eab308" stroke="#ffffff" stroke-width="1"/>
+<text x="1086" y="1230" fill="#cbd5e1" font-size="13">Sarı: MISO → Sağ 8 (002)</text>
+<circle cx="1570" cy="1225" r="7" fill="#6366f1" stroke="#ffffff" stroke-width="1"/>
+<text x="1586" y="1230" fill="#cbd5e1" font-size="13">İndigo: SCK → Sağ 11 (111)</text>
+<circle cx="70" cy="1255" r="7" fill="#f8fafc" stroke="#ffffff" stroke-width="1"/>
+<text x="86" y="1260" fill="#cbd5e1" font-size="13">Beyaz: RXEN → Sol 6 (017)</text>
+<circle cx="570" cy="1255" r="7" fill="#d946ef" stroke="#ffffff" stroke-width="1"/>
+<text x="586" y="1260" fill="#cbd5e1" font-size="13">Fuşya: BUSY → Sağ 7 (029)</text>
+<circle cx="1070" cy="1255" r="7" fill="#8b5cf6" stroke="#ffffff" stroke-width="1"/>
+<text x="1086" y="1260" fill="#cbd5e1" font-size="13">Mor: DIO1 → Sağ 12 (010)</text>
+<circle cx="1570" cy="1255" r="7" fill="#f59e0b" stroke="#ffffff" stroke-width="1"/>
+<text x="1586" y="1260" fill="#cbd5e1" font-size="13">Altın: RST → Sağ 13 (009)</text>
+<circle cx="70" cy="1285" r="7" fill="#10b981" stroke="#ffffff" stroke-width="1"/>
+<text x="86" y="1290" fill="#cbd5e1" font-size="13">Zümrüt: OLED SCL → Sol 11 (011)</text>
+<circle cx="570" cy="1285" r="7" fill="#84cc16" stroke="#ffffff" stroke-width="1"/>
+<text x="586" y="1290" fill="#cbd5e1" font-size="13">Fıstık: OLED SDA → Sol 12 (104)</text>
+<circle cx="1070" cy="1285" r="7" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+<text x="1086" y="1290" fill="#cbd5e1" font-size="13">Kırmızı köprü: TXEN ↔ DIO2 (modül üstünde)</text>
+<circle cx="1570" cy="1285" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="1586" y="1290" fill="#cbd5e1" font-size="13">Mavi gövde: 220 µF kondansatör (3V3 ↔ GND, sarı çerçeve)</text>
+<text x="60" y="1350" fill="#fca5a5" font-size="13" font-weight="bold">Anten takılı değilken asla güç verme · LoRa ve OLED yalnızca VCC (3.3 V) pinine, RAW/B+ pinine asla · USB takılıyken lehim yapma</text>
+</svg>

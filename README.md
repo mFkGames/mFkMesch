@@ -10,6 +10,8 @@ mFkMesch, Türkiye'de kolaylıkla temin edilebilen hazır modüllerin kablo ile 
 > **Cihaz, tüm sistemin lehimlenmesi ve bağlantıların kontrolü tamamlanmadan çalıştırılmamalıdır.**
 >
 > **Anten takılı değilken cihaza kesinlikle enerji verilmemelidir.** Antensiz çalıştırma, LoRa modülünde kalıcı hasara yol açabilir.
+>
+> Tek istisna: firmware, LoRa modülü ve diğer bileşenler lehimlenmeden önce yalnızca ProMicro kartına USB üzerinden yüklenebilir.
 
 ![Sistem kablolama şeması](diagram/sistem_kablolama.png)
 

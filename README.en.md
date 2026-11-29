@@ -10,6 +10,8 @@ mFkMesch is a [Meshtastic](https://meshtastic.org) node built by wiring together
 > **Do not power the device until the entire system has been soldered and all connections have been checked.**
 >
 > **Never power the device without the antenna attached.** Operating without an antenna may permanently damage the LoRa module.
+>
+> The only exception: the firmware may be flashed over USB to the bare ProMicro board before the LoRa module and other components are soldered.
 
 ![System wiring diagram](diagram/sistem_kablolama.png)
 

@@ -4,7 +4,7 @@ Kullanım: python kutu_sablonu.py
 import os, pathlib, subprocess, tempfile
 
 T = 2.0                 # mukavva kalınlığı
-IW, IH, ID = 38, 52, 20 # iç en, boy, derinlik
+IW, IH, ID = 38, 82, 20 # iç en, boy, derinlik (boy: ilk sürümün 52'si montajda 3 cm kısa kaldı)
 OW, OH, OD = IW + 2*T, IH + 2*T, ID + 2*T
 
 CUT, HOLE, PART, NOTE = "#000", "#d00000", "#1d4ed8", "#444"
@@ -31,49 +31,49 @@ def dim_v(x, y, h, s):
 # ---------------- başlık ----------------
 t(105, 12, "mFkMesch · Mukavva Kutu Şablonu", 5.5, "middle", bold=True)
 t(105, 18, f"Mukavva {cm(T)} cm · İç {cm(IW)}×{cm(IH)}×{cm(ID)} cm · Dış {cm(OW)}×{cm(OH)}×{cm(OD)} cm · Ekran ön yüzde · ölçüler cm", 3, "middle", NOTE)
-t(105, 23, "%100 ölçekte (\"gerçek boyut\") yazdır, sonra aşağıdaki 5 cm çizgisini cetvelle kontrol et.", 2.6, "middle", HOLE)
+t(105, 23, "%100 ölçekte (\"gerçek boyut\") yazdır, sonra en alttaki 10 cm cetvelini cetvelle kontrol et.", 2.6, "middle", HOLE)
 
 # ---------------- 1:1 parçalar ----------------
 t(12, 31, "1) KESİM PARÇALARI — GERÇEK BOYUT (1:1)", 3.4, bold=True)
 y0 = 40
-# Ön yüz
+# Ön yüz (ekran üstte, USB-C altta)
 x = 18
 r(x, y0, OW, OH)
 r(x + 9.5, y0 + 9, 23, 12, HOLE, 0.45)           # ekran penceresi
 t(x + OW/2, y0 + 16, "PENCERE", 2.2, "middle", HOLE)
 t(x + OW/2, y0 + 19, "2,3×1,2", 2.0, "middle", HOLE)
-t(x + OW/2, y0 + 38, "ÖN YÜZ", 3, "middle", bold=True)
-t(x + OW/2, y0 + 42, "(ekran)", 2.4, "middle", NOTE)
+t(x + OW/2, y0 + OH/2 + 8, "ÖN YÜZ", 3, "middle", bold=True)
+t(x + OW/2, y0 + OH/2 + 12, "(ekran)", 2.4, "middle", NOTE)
 t(x + OW/2, y0 + 3.5, "↑ ÜST", 2.2, "middle", NOTE)
 dim_h(x, y0 - 2.5, OW, cm(OW)); dim_v(x - 2.5, y0, OH, cm(OH))
 dim_v(x + 7, y0, 9, "0,9")
 # Arka kapak
 x = 72
 r(x, y0, OW, OH)
-t(x + OW/2, y0 + 26, "ARKA KAPAK", 3, "middle", bold=True)
-t(x + OW/2, y0 + 30.5, "(pil buradan çıkar,", 2.3, "middle", NOTE)
-t(x + OW/2, y0 + 34, "bantla / sıkı geçme)", 2.3, "middle", NOTE)
+t(x + OW/2, y0 + OH/2 - 2, "ARKA KAPAK", 3, "middle", bold=True)
+t(x + OW/2, y0 + OH/2 + 2.5, "(pil buradan çıkar,", 2.3, "middle", NOTE)
+t(x + OW/2, y0 + OH/2 + 6, "bantla / sıkı geçme)", 2.3, "middle", NOTE)
 dim_h(x, y0 - 2.5, OW, cm(OW))
 # Sol duvar (anahtar)
 x = 128
 r(x, y0, ID, IH)
 r(x + ID/2 - 1.25, y0 + 10 - 3, 2.5, 6, HOLE, 0.45)   # anahtar yarığı
 t(x + ID/2, y0 + 3.2, "ön ←", 2.0, "middle", NOTE)
-t(x + ID/2, y0 + 30, "SOL", 3, "middle", bold=True)
-t(x + ID/2, y0 + 34, "DUVAR", 2.6, "middle", bold=True)
 t(x + ID/2, y0 + 20, "anahtar", 2.0, "middle", HOLE)
 t(x + ID/2, y0 + 22.5, "0,6×0,25", 2.0, "middle", HOLE)
+t(x + ID/2, y0 + IH/2 + 4, "SOL", 3, "middle", bold=True)
+t(x + ID/2, y0 + IH/2 + 8, "DUVAR", 2.6, "middle", bold=True)
 dim_h(x, y0 - 2.5, ID, cm(ID)); dim_v(x + ID + 2.5, y0, IH, cm(IH))
 # Sağ duvar (anten)
 x = 160
 r(x, y0, ID, IH)
 r(x + 1, y0 + 3.5, 10, 45, PART, 0.3, "#dbeafe", "1.2 0.8")
 t(x + 6, y0 + 26, "ANTEN (içe yapışır)", 2.0, "middle", PART, rot=-90)
-t(x + 15.5, y0 + 26, "SAĞ DUVAR", 2.6, "middle", bold=True, rot=-90)
-t(x + 1, y0 + 51, "ön", 1.8, "start", NOTE)
+t(x + 15.5, y0 + IH/2, "SAĞ DUVAR", 2.6, "middle", bold=True, rot=-90)
+t(x + 1, y0 + IH - 1, "ön", 1.8, "start", NOTE)
 dim_h(x, y0 - 2.5, ID, cm(ID))
 # Üst / alt duvar
-y1 = 108
+y1 = y0 + OH + 8
 x = 18
 r(x, y1, OW, ID)
 t(x + OW/2, y1 + 11, "ÜST DUVAR", 3, "middle", bold=True)
@@ -87,63 +87,57 @@ t(x + 31, y1 + 11, "ALT DUVAR", 2.8, "middle", bold=True)
 t(x + 1, y1 + 3, "ön kenar", 1.8, "start", NOTE)
 t(x + OW/2, y1 + ID + 3.5, "önden bakınca SOL ←→ SAĞ", 2.0, "middle", NOTE)
 dim_h(x, y1 - 2.5, OW, cm(OW))
-# 5 cm kontrol çizgisi
-x, y = 128, 115
-o.append(f'<rect x="{x}" y="{y}" width="50" height="3" fill="#000"/>')
-for i in range(0, 51, 10):
-    l(x + i, y + 3, x + i, y + 5, CUT, 0.25); t(x + i, y + 7.5, str(i // 10), 1.8, "middle")
-t(x + 25, y - 1.5, "KONTROL: tam 5 cm olmalı", 2.4, "middle", bold=True)
 
 # açıklama
-yl = 137
+yl = y1 + ID + 11
 r(12, yl - 3.2, 3, 3, CUT, 0.35); t(17, yl - 0.6, "siyah = dış kesim", 2.4)
 r(52, yl - 3.2, 3, 3, HOLE, 0.45); t(57, yl - 0.6, "kırmızı = delik / pencere (önce bunları kes)", 2.4)
 r(130, yl - 3.2, 3, 3, PART, 0.3, "#dbeafe", "1.2 0.8"); t(135, yl - 0.6, "mavi kesik = yapıştırma yeri", 2.4)
 t(12, yl + 5, "Montaj: 4 duvarı ön yüzün ARKASINA, kenarlarına sıcak silikonla yapıştır. Üst/alt duvarlar yan duvarların uçlarını kapatır.", 2.3, color=NOTE)
 t(12, yl + 9, "Delikleri kesmeden önce parçaları yerine tutup kalemle teyit et (modüller arası ±0,1 cm fark olabilir).", 2.3, color=NOTE)
 
-# ---------------- iç yerleşim (1.5x) ----------------
-S = 1.25
-t(12, 155, "2) İÇ YERLEŞİM — ÖNDEN BAKIŞ, KATMAN KATMAN (1.25× büyütülmüş)", 3.4, bold=True)
-yv = 163
+# ---------------- iç yerleşim (0.8x) ----------------
+S = 0.8
+ys = yl + 18
+t(12, ys, "2) İÇ YERLEŞİM — ÖNDEN (0,8×)", 3.4, bold=True)
+yv = ys + 8
 def panel(x, title, sub):
     r(x, yv, IW*S, IH*S, CUT, 0.5)
-    t(x + IW*S/2, yv - 2, title, 2.7, "middle", bold=True)
-    t(x + IW*S/2, yv + IH*S + 4, sub, 2.2, "middle", NOTE)
-def part(x0, x, y, w, h, label, fill, lab2=None, size=2.2):
+    t(x + IW*S/2, yv - 2, title, 2.4, "middle", bold=True)
+    t(x + IW*S/2, yv + IH*S + 3.5, sub, 1.9, "middle", NOTE)
+def part(x0, x, y, w, h, label, fill, lab2=None, size=1.8):
     r(x0 + x*S, yv + y*S, w*S, h*S, "#333", 0.3, fill, rx=0.6)
     cy = yv + (y + h/2)*S
-    t(x0 + (x + w/2)*S, cy + (0 if lab2 else 0.8), label, size, "middle", bold=True)
-    if lab2: t(x0 + (x + w/2)*S, cy + 3.2, lab2, 1.9, "middle", NOTE)
+    t(x0 + (x + w/2)*S, cy + (0 if lab2 else 0.7), label, size, "middle", bold=True)
+    if lab2: t(x0 + (x + w/2)*S, cy + 2.6, lab2, 1.6, "middle", NOTE)
 
-# Katman A: OLED + kondansatör
-xa = 22
-panel(xa, "A · ön katman", "ön yüzün hemen arkası")
+B = IH - 52   # alttaki (USB tarafı) parçaların ilk sürüme göre kayması
+# Katman A: OLED (üstte) + kondansatör
+xa = 14
+panel(xa, "A · ön", "ön yüzün arkası")
 part(xa, 5.25, 0, 27.5, 27.8, "OLED", "#fef3c7", "2,75×2,78")
 r(xa + 7.5*S, yv + 7*S, 23*S, 12*S, HOLE, 0.35, None, "1 0.6")
-t(xa + 19*S, yv + 6.2*S, "pencere", 1.8, "middle", HOLE)
-part(xa, 12, 36, 14, 8, "220µF", "#e5e7eb", "yatık")
-# Katman B: ProMicro + Ra + anahtar
-xb = 81
-panel(xb, "B · orta katman", "USB-C alt duvardaki deliğe")
-part(xb, 1, 19, 18, 33, "ProMicro", "#dcfce7", "1,8×3,3")
-r(xb + 6*S, yv + 51*S, 8*S, 2.5*S, HOLE, 0.35, "#fee2e2")
-part(xb, 21, 28, 16, 17, "Ra-01SCH", "#ede9fe", "1,6×1,7", 2.0)
+part(xa, 12, 36 + B, 14, 8, "220µF", "#e5e7eb")
+# Katman B: ProMicro (altta, USB-C) + Ra + anahtar
+xb = 54
+panel(xb, "B · orta", "USB-C alt deliğe")
+part(xb, 1, 19 + B, 18, 33, "ProMicro", "#dcfce7", "1,8×3,3")
+r(xb + 6*S, yv + (51 + B)*S, 8*S, 2.5*S, HOLE, 0.35, "#fee2e2")
+part(xb, 21, 28 + B, 16, 17, "Ra-01", "#ede9fe", "1,6×1,7")
 part(xb, 0, 6, 3.6, 8.6, "", "#e5e7eb")
-t(xb + 5*S, yv + 10.5*S, "anahtar", 1.9, "start", NOTE)
+t(xb + 5*S, yv + 10.5*S, "anahtar", 1.7, "start", NOTE)
 o.append(f'<rect x="{xb + 37*S:.2f}" y="{yv + 3.5*S:.2f}" width="{1*S:.2f}" height="{45*S:.2f}" fill="{PART}"/>')
-t(xb + 35*S, yv + 14*S, "anten", 1.9, "end", PART)
-l(xb + 33*S, yv + 30*S, xb + 37*S, yv + 22*S, PART, 0.3)   # IPEX kablosu
+t(xb + 35*S, yv + 14*S, "anten", 1.7, "end", PART)
+l(xb + 33*S, yv + (30 + B)*S, xb + 37*S, yv + 40*S, PART, 0.3)   # IPEX kablosu
 # Katman C: pil
-xc = 140
-panel(xc, "C · arka katman", "arka kapağın önü")
-part(xc, 4, 6, 30, 40, "LiPo", "#fee2e2", "503040 / 603040")
-t(xc + 19*S, yv + 49.5*S, "kablolar → anahtar / B+", 1.9, "middle", NOTE)
+xc = 94
+panel(xc, "C · arka", "arka kapağın önü")
+part(xc, 4, (IH - 40)/2, 30, 40, "LiPo", "#fee2e2", "503040")
 
 # ---------------- kesit ----------------
-yk = 246
-t(12, yk - 4, "3) ÜSTTEN KESİT (1.6×) — katman kalınlıkları", 3.4, bold=True)
-K, xk = 1.6, 22
+K, xk = 1.2, 134
+yk = yv
+t(130, ys, "3) ÜSTTEN KESİT (1,2×)", 3.4, bold=True)
 r(xk, yk, OW*K, OD*K, CUT, 0.5)
 layers = [(0, T, "#a3a3a3", "ön yüz"), (T, 6, "#fef3c7", "OLED ~0,6"), (T+6, 6, "#dcfce7", "ProMicro+Ra ~0,6"),
           (T+12, 6, "#fee2e2", "pil ~0,6"), (T+18, 2, "#f3f4f6", "sünger"), (T+20, T, "#a3a3a3", "arka kapak")]
@@ -151,23 +145,30 @@ for d, h, c, name in layers:
     r(xk + T*K if 0 < d < T+20 else xk, yk + d*K, (IW if 0 < d < T+20 else OW)*K, h*K, "#555", 0.2, c)
 r(xk, yk + T*K, T*K, ID*K, "#555", 0.2, "#a3a3a3"); r(xk + (OW-T)*K, yk + T*K, T*K, ID*K, "#555", 0.2, "#a3a3a3")
 o.append(f'<rect x="{xk + (OW-T)*K - 0.6:.2f}" y="{yk + (T+1)*K:.2f}" width="0.6" height="{10*K:.2f}" fill="{PART}"/>')
-yy = yk
-for d, h, c, name in layers:
-    t(xk + OW*K + 4, yk + (d + h/2)*K + 0.8, name, 2.2)
-    l(xk + OW*K, yk + (d + h/2)*K, xk + OW*K + 3, yk + (d + h/2)*K, NOTE, 0.2)
+lab_y = [yk + 0.5, yk + 5.5, yk + 11.5, yk + 18, yk + 23.5, yk + 28.5]   # etiketler çakışmasın
+for (d, h, c, name), ty in zip(layers, lab_y):
+    t(xk + OW*K + 4, ty + 0.7, name, 1.9)
+    l(xk + OW*K, yk + (d + h/2)*K, xk + OW*K + 3, ty, NOTE, 0.2)
 dim_v(xk - 2.5, yk, OD, cm(OD))
-t(xk + 2, yk - 0.8, "ÖN ↑", 2.0, color=NOTE)
-t(xk + OW*K - 4, yk + (T+11.5)*K, "anten →", 1.8, "end", PART)
+t(xk + 1, yk - 0.8, "ÖN ↑", 1.8, color=NOTE)
 # notlar
-xn = 118
+xn, yn = 130, yk + OD*K + 8
 notes = ["• Anten pile değmesin; sağ duvarın ön yarısında.",
-         "• Pil 5 cm boyundaysa (1000 mAh 603450) iç boyu",
-         "  5,6, dış boyu 6 cm yap.",
+         "• İç boy 8,2 cm: 5 cm'lik pil (603450) de sığar.",
          "• OLED'in pinleri üstte; ekran pencereye ortalı.",
          "• Kutu metal değil; LoRa sinyali için uygun.",
          "• Ara katmanlara ince karton koy: kısa devre olmaz."]
 for i, s in enumerate(notes):
-    t(xn, yk + 3 + i*5, s, 2.3, color=NOTE)
+    t(xn, yn + i*4.5, s, 2.1, color=NOTE)
+# 10 cm kontrol cetveli (sayfa altında ortalı, kenarlara taşmaz)
+x, y = 55, 276
+o.append(f'<rect x="{x}" y="{y}" width="100" height="3" fill="#000"/>')
+for i in range(0, 101):
+    h = 2 if i % 10 == 0 else (1.4 if i % 5 == 0 else 0.8)
+    l(x + i, y + 3, x + i, y + 3 + h, CUT, 0.2 if i % 10 else 0.25)
+    if i % 10 == 0: t(x + i, y + 8, str(i // 10), 1.8, "middle")
+t(x + 50, y - 1.5, "KONTROL: tam 10 cm olmalı", 2.4, "middle", bold=True)
+print("alt kenar (mm):", round(yv + IH*S + 3.5, 1), "/ 297")
 
 svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" '
        'font-family="Arial, Helvetica, sans-serif">\n<rect width="210" height="297" fill="#fff"/>\n'
